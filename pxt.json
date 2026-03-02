@@ -6,7 +6,8 @@
         "animation": "*",
         "sprite-scaling": "*",
         "Timers": "github:microsoft/arcade-timers#v1.1.0",
-        "pxt-scaling": "github:jwunderl/pxt-scaling#v0.1.2"
+        "pxt-scaling": "github:jwunderl/pxt-scaling#v0.1.2",
+        "Team 404": "github:hahuangt-cpu/team-404#df8a796a7041c612616400e0ee24d12804805489"
     },
     "files": [
         "main.blocks",
@@ -20,7 +21,7 @@
         "test.ts"
     ],
     "targetVersions": {
-        "target": "4.0.7",
+        "target": "4.0.8",
         "targetId": "arcade"
     },
     "supportedTargets": [
